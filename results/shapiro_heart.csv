@@ -1,0 +1,14 @@
+zmienna;statystyka;p;normalny
+age;0.9755;0.0001;False
+anaemia;0.6296;0.0;False
+creatinine_phosphokinase;0.5143;0.0;False
+diabetes;0.6266;0.0;False
+ejection_fraction;0.9473;0.0;False
+high_blood_pressure;0.6034;0.0;False
+platelets;0.9115;0.0;False
+serum_creatinine;0.5515;0.0;False
+serum_sodium;0.939;0.0;False
+sex;0.6034;0.0;False
+smoking;0.5881;0.0;False
+time;0.9468;0.0;False
+DEATH_EVENT;0.5881;0.0;False

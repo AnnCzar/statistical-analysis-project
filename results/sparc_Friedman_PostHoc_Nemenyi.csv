@@ -1,0 +1,7 @@
+para;statystyka;p_skorygowane;istotny
+Test 1 vs Test 2;Nemenyi;0.1132;NIE
+Test 1 vs Test 3;Nemenyi;0.0002;TAK
+Test 1 vs Test 4;Nemenyi;0.0893;NIE
+Test 2 vs Test 3;Nemenyi;0.2144;NIE
+Test 2 vs Test 4;Nemenyi;0.9996;NIE
+Test 3 vs Test 4;Nemenyi;0.2588;NIE

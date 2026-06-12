@@ -1,0 +1,4 @@
+test;zmienna;grupy;czynnik2;statystyka;p;istotny;normalnosc_ok;homogenicznosc_ok
+ANOVA 2-czynnikowa;LDLJ;C(group);group × test(1,2);9.3574;0.0002;TAK;True;True
+ANOVA 2-czynnikowa;LDLJ;C(test);group × test(1,2);40.6334;0.0;TAK;True;True
+ANOVA 2-czynnikowa;LDLJ;C(group):C(test);group × test(1,2);0.3526;0.7036;NIE;True;True

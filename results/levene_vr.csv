@@ -1,0 +1,7 @@
+zmienna;grupy;statystyka;p;równe_wariancje
+LDLJ;Młodzi vs Starsi;1.4748;0.2295;równe
+LDLJ;Starsi vs Parkinson;0.3137;0.5791;równe
+LDLJ;Młodzi vs Parkinson;2.3132;0.137;równe
+sparc;Młodzi vs Starsi;17.4096;0.0001;nierówne
+sparc;Starsi vs Parkinson;4.7879;0.0356;nierówne
+sparc;Młodzi vs Parkinson;12.7291;0.001;nierówne

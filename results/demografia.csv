@@ -1,0 +1,4 @@
+Kohorta;Liczba osób (N);Średni wiek;SD wieku;Zakres wieku;Płeć (K);Płeć (M);Płeć (K / M)
+Younger;31;23.13;1.59;19-26;15;16;15 / 16
+Older;29;70.52;8.41;52-82;15;14;15 / 14
+Parkinson;7;72.29;8.52;59-85;1;6;1 / 6

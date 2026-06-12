@@ -1,0 +1,7 @@
+group;zmienna;statystyka;p;normalny
+Starsi;LDLJ;0.9816;0.8765;True
+Starsi;sparc;0.9538;0.2291;True
+Młodzi;LDLJ;0.9567;0.2383;True
+Młodzi;sparc;0.906;0.0102;False
+Parkinson;LDLJ;0.9505;0.7345;True
+Parkinson;sparc;0.8083;0.0494;False
